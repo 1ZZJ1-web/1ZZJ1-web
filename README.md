@@ -1,16 +1,22 @@
-## Hi there 👋
+# 你好，我是 1ZZJ1-web 👋
 
-<!--
-**1ZZJ1-web/1ZZJ1-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+欢迎来到我的 GitHub 主页！
 
-Here are some ideas to get you started:
+## 关于我
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 我目前正在学习编程，探索各种有趣的技术
+- 🌱 我正在学习：待补充
+- 💬 欢迎和我交流：待补充
+- 📫 联系我：待补充
+
+## 技术栈
+
+待补充（例如：Python、JavaScript、Java……）
+
+## 精选项目
+
+待补充（例如：[项目名](链接) —— 一句话介绍）
+
+---
+
+⭐️ 感谢你的访问，欢迎 Star 和 Follow！
